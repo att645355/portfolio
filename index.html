@@ -1,19 +1,21 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>أحمد شوقي مهلب | ببني مواقع كاملة</title>
-<meta name="description" content="أحمد شوقي مهلب | ببني مواقع ويب كاملة من الفكرة للنشر: واجهة، تسجيل دخول، قاعدة بيانات، ولوحة تحكم.">
+<title>Ahmed Shawky · Full websites from scratch</title>
+<meta name="description" content="I build complete websites, from idea to code to deployment.">
 <meta name="theme-color" content="#0b0b0b">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0b0b'/%3E%3Ctext x='32' y='44' font-size='34' font-family='Tahoma,Arial' font-weight='700' fill='%23b6e23a' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="Ahmed Shawky · Full websites from scratch">
+<meta property="og:description" content="I build complete websites, from idea to code to deployment.">
+<meta property="og:image" content="ahmed.jpg">
+<link rel="icon" href="ahmed.jpg">
 <style>
   :root{
     --bg:#0b0b0b;
     --card:#14170f;
     --card-2:#1a1e12;
     --lime:#b6e23a;
-    --lime-2:#7fc400;
     --ink:#eef1e6;
     --mut:#9aa08f;
     --r:20px;
@@ -21,87 +23,86 @@
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{
-    margin:0;background:var(--bg);color:var(--ink);line-height:1.75;
-    font-family:system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif;
+    margin:0;background:var(--bg);color:var(--ink);line-height:1.7;
+    font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
     -webkit-tap-highlight-color:transparent;
   }
   .wrap{max-width:1000px;margin:0 auto;padding:22px 18px 48px}
   .hero{
     background:radial-gradient(circle at 82% 18%,#2c3a10 0,#12150c 55%,#0b0b0b 100%);
-    border-radius:28px;padding:34px 26px 30px;margin-bottom:30px;
+    border-radius:28px;padding:34px 30px;
+    display:flex;align-items:center;gap:34px;margin-bottom:34px;
+  }
+  .heroText{flex:1 1 auto;min-width:0}
+  .heroPhoto{flex:0 0 auto}
+  .heroPhoto img{
+    width:190px;height:190px;border-radius:50%;object-fit:cover;display:block;
+    box-shadow:0 0 0 5px rgba(182,226,58,.16);
   }
   .pill{
     display:inline-flex;align-items:center;gap:8px;background:rgba(182,226,58,.12);
-    color:var(--lime);font-size:13px;font-weight:700;padding:6px 14px;border-radius:999px;
+    color:var(--lime);font-size:12.5px;font-weight:700;padding:6px 14px;border-radius:999px;
+    letter-spacing:.2px;
   }
   .pill i{width:7px;height:7px;border-radius:50%;background:var(--lime);display:block}
-  h1{font-size:clamp(30px,6vw,46px);line-height:1.2;margin:16px 0 2px;letter-spacing:-.5px}
-  .en{color:var(--mut);font-size:14px;letter-spacing:.4px;direction:ltr;text-align:right;margin:0}
-  .lead{font-size:clamp(18px,3.4vw,23px);font-weight:700;margin:18px 0 10px;color:#fff}
-  .lead b{color:var(--lime)}
-  .sub{color:#c6cbb9;font-size:15.5px;max-width:62ch;margin:0}
-  .facts{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 22px}
-  .facts div{background:rgba(255,255,255,.05);border-radius:16px;padding:12px 18px;min-width:120px}
-  .facts b{display:block;color:var(--lime);font-size:19px;line-height:1.3}
-  .facts span{font-size:12.5px;color:var(--mut)}
+  h1{font-size:clamp(30px,5.4vw,46px);line-height:1.15;margin:16px 0 0;letter-spacing:-.8px}
+  .role{color:var(--lime);font-size:15px;font-weight:700;letter-spacing:.4px;margin:6px 0 0}
+  .lead{font-size:clamp(18px,3vw,23px);font-weight:700;margin:18px 0 10px;color:#fff;max-width:34ch}
+  .sub{color:#c6cbb9;font-size:15px;max-width:52ch;margin:0}
+  .ctaRow{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
   .cta{
     display:inline-flex;align-items:center;gap:8px;background:var(--lime);color:#0b0b0b;
-    text-decoration:none;font-weight:800;font-size:15px;padding:13px 26px;border-radius:14px;
+    text-decoration:none;font-weight:800;font-size:15px;padding:13px 24px;border-radius:14px;
     transition:transform .15s ease,box-shadow .15s ease;
   }
   .cta:hover{transform:translateY(-1px);box-shadow:0 10px 26px rgba(182,226,58,.22)}
+  .ghost{
+    display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.06);
+    color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:13px 22px;border-radius:14px;
+  }
+  .ghost:hover{background:rgba(255,255,255,.12)}
   h2{font-size:22px;margin:0 0 4px}
   .h2sub{color:var(--mut);font-size:14px;margin:0 0 18px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(268px,1fr));gap:14px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
   .card{
-    background:var(--card);border-radius:var(--r);padding:20px 20px 18px;
-    display:flex;flex-direction:column;gap:10px;
-    transition:transform .18s ease,background .18s ease;
+    background:var(--card);border-radius:var(--r);padding:22px;
+    display:flex;flex-direction:column;gap:12px;transition:transform .18s ease,background .18s ease;
   }
   .card:hover{transform:translateY(-3px);background:var(--card-2)}
-  .top{display:flex;align-items:center;gap:12px}
-  .ic{
-    width:44px;height:44px;border-radius:14px;background:rgba(182,226,58,.12);
-    display:flex;align-items:center;justify-content:center;font-size:21px;flex:none;
+  .top{display:flex;align-items:center;gap:14px}
+  .logo{
+    width:52px;height:52px;border-radius:14px;background:#0f120b;object-fit:contain;
+    padding:5px;flex:none;
   }
-  .card h3{margin:0;font-size:18px}
-  .card .kind{font-size:12px;color:var(--mut);display:block;margin-top:1px}
+  .card h3{margin:0;font-size:19px;line-height:1.3}
+  .card h3[dir=rtl]{font-family:Tahoma,'Segoe UI',Arial,sans-serif}
+  .kind{font-size:12.5px;color:var(--mut);display:block;margin-top:2px}
   .card p{margin:0;font-size:14.5px;color:#c6cbb9;flex:1}
-  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+  .tags{display:flex;flex-wrap:wrap;gap:6px}
   .tags span{font-size:11.5px;color:#a8b58f;background:rgba(255,255,255,.05);border-radius:999px;padding:3px 10px}
   .btn{
-    display:inline-flex;align-items:center;justify-content:center;gap:7px;margin-top:6px;
+    display:inline-flex;align-items:center;justify-content:center;gap:7px;
     text-decoration:none;font-weight:800;font-size:14px;padding:11px 16px;border-radius:12px;
     background:rgba(182,226,58,.13);color:var(--lime);transition:background .15s ease,color .15s ease;
   }
   .btn:hover{background:var(--lime);color:#0b0b0b}
-  .badge{
-    display:inline-flex;align-self:flex-start;margin-top:6px;font-size:12.5px;font-weight:700;
-    color:var(--mut);background:rgba(255,255,255,.06);border-radius:999px;padding:6px 13px;
-  }
   .contact{
-    background:radial-gradient(circle at 15% 20%,#24300d 0,#12150c 70%);
-    border-radius:26px;padding:28px 24px;margin-top:32px;
+    background:radial-gradient(circle at 12% 20%,#24300d 0,#12150c 70%);
+    border-radius:26px;padding:30px 26px;margin-top:34px;
   }
-  .contact h2{margin-bottom:8px}
-  .contact p{color:#c6cbb9;margin:0 0 18px;font-size:15px}
-  .mailrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-  .mail{
-    direction:ltr;background:rgba(255,255,255,.06);color:#fff;border-radius:12px;
-    padding:12px 16px;font-size:15px;font-weight:700;text-decoration:none;letter-spacing:.2px;
+  .contact p{color:#c6cbb9;margin:6px 0 20px;font-size:15px;max-width:46ch}
+  .wa{
+    display:inline-flex;align-items:center;gap:10px;background:var(--lime);color:#0b0b0b;
+    text-decoration:none;font-weight:800;font-size:16px;padding:14px 26px;border-radius:14px;
   }
-  .mail:hover{background:rgba(255,255,255,.11)}
-  .copy{
-    background:var(--lime);color:#0b0b0b;border:0;border-radius:12px;padding:12px 18px;
-    font:inherit;font-weight:800;font-size:14px;cursor:pointer;
-  }
-  .copy:active{transform:scale(.98)}
+  .wa:hover{box-shadow:0 10px 26px rgba(182,226,58,.22)}
+  .wa svg{width:20px;height:20px;flex:none}
   footer{color:#6f7666;font-size:12.5px;text-align:center;margin-top:34px}
-  @media(max-width:520px){
+  @media(max-width:720px){
+    .hero{flex-direction:column-reverse;align-items:flex-start;padding:26px 20px;gap:20px;border-radius:22px}
+    .heroPhoto img{width:132px;height:132px}
     .wrap{padding:14px 12px 36px}
-    .hero{padding:26px 18px 24px;border-radius:22px}
-    .facts div{flex:1;min-width:0;padding:10px 12px}
-    .facts b{font-size:17px}
+    .lead{max-width:none}
   }
 </style>
 </head>
@@ -109,116 +110,82 @@
 <div class="wrap">
 
   <header class="hero">
-    <span class="pill"><i></i>متاح لشغل حر</span>
-    <h1>أحمد شوقي مهلب</h1>
-    <p class="en">Ahmed Shawky Mehleb</p>
-    <p class="lead">ببني <b>مواقع كاملة</b>، من الفكرة للكود للنشر.</p>
-    <p class="sub">
-      طالب سنة أولى في كلية الحاسبات والمعلومات. بعمل الواجهة، وتسجيل الدخول، وقاعدة البيانات، ولوحة التحكم،
-      وبنشر الموقع بنفسي. كل المشاريع اللي تحت شغالة على النت دلوقتي، افتح أي واحد وشوفه بنفسك.
-    </p>
-    <div class="facts">
-      <div><b>٦ مشاريع</b><span>لايف على النت</span></div>
-      <div><b>كامل</b><span>من الصفر للنشر</span></div>
-      <div><b>موبايل أولاً</b><span>أي حاجة بعملها</span></div>
+    <div class="heroText">
+      <span class="pill"><i></i>Available for freelance work</span>
+      <h1>Ahmed Shawky</h1>
+      <p class="role">Full websites from scratch</p>
+      <p class="lead">I build complete websites, from idea to code to deployment.</p>
+      <p class="sub">
+        Computer Science student, <span id="age">18</span> years old. Comfortable with programming
+        languages and databases, and I build complete programming projects end to end: the interface,
+        login, the database and the admin panel.
+      </p>
+      <div class="ctaRow">
+        <a class="cta" href="#work">See my work</a>
+        <a class="ghost" href="https://wa.me/201011181495" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
     </div>
-    <a class="cta" href="#work">شوف شغلي ↓</a>
+    <div class="heroPhoto">
+      <img src="ahmed.jpg" alt="Ahmed Shawky">
+    </div>
   </header>
 
-  <h2 id="work">المشاريع</h2>
-  <p class="h2sub">اضغط «شوف الموقع» وهيفتح في تاب جديد.</p>
+  <section id="work">
+    <h2>Work</h2>
+    <p class="h2sub">Two live projects. Open either one.</p>
+    <div class="grid">
 
-  <div class="grid">
+      <article class="card">
+        <div class="top">
+          <img class="logo" src="https://att645355.github.io/akla/assets/olive-512.png" alt="Zatouna">
+          <div>
+            <h3 dir="rtl" lang="ar">زتونة</h3>
+            <span class="kind" dir="rtl" lang="ar">تطبيق توصيل أكل</span>
+          </div>
+        </div>
+        <p>A full delivery app: restaurants and offers, cart and orders, couriers with their own tasks, wallet and coupons, and live order tracking.</p>
+        <div class="tags"><span>HTML / CSS / JS</span><span>Firebase</span><span>PWA</span></div>
+        <a class="btn" href="https://att645355.github.io/akla/" target="_blank" rel="noopener">View site ↗</a>
+      </article>
 
-    <article class="card">
-      <div class="top">
-        <span class="ic">🫒</span>
-        <div><h3>زتونة</h3><span class="kind">تطبيق توصيل أكل</span></div>
-      </div>
-      <p>تطبيق توصيل كامل: مطاعم وعروض، سلة وطلبات، مندوبين ومهامهم، محفظة وكوبونات، وتتبع حالة الطلب لحظة بلحظة.</p>
-      <div class="tags"><span>HTML / CSS / JS</span><span>Firebase</span><span>PWA</span></div>
-      <a class="btn" href="https://att645355.github.io/akla/" target="_blank" rel="noopener">شوف الموقع ↗</a>
-    </article>
+      <article class="card">
+        <div class="top">
+          <img class="logo" src="https://popeyegym0.github.io/1/images/logo.png" alt="Popeye Gym">
+          <div>
+            <h3>Popeye Gym</h3>
+            <span class="kind" dir="rtl" lang="ar">متجر مكملات غذائية</span>
+          </div>
+        </div>
+        <p>Supplements store site for a local gym: product sections, branch details and opening hours, and orders that go straight to WhatsApp.</p>
+        <div class="tags"><span>HTML / CSS / JS</span><span>Store</span><span>WhatsApp</span></div>
+        <a class="btn" href="https://popeyegym0.github.io/1/" target="_blank" rel="noopener">View site ↗</a>
+      </article>
 
-    <article class="card">
-      <div class="top">
-        <span class="ic">🚐</span>
-        <div><h3>العربية</h3><span class="kind">نظام حجز مقاعد</span></div>
-      </div>
-      <p>حجز مقاعد في عربيات مشتركة: اختيار العربية والمحطة، حجز ذهاب أو عودة، ولوحة أدمن ولوحة سواق لكل عربية.</p>
-      <div class="tags"><span>HTML / CSS / JS</span><span>Firebase Auth</span><span>لوحة تحكم</span></div>
-      <a class="btn" href="https://att645355.github.io/arabiya/" target="_blank" rel="noopener">شوف الموقع ↗</a>
-    </article>
-
-    <article class="card">
-      <div class="top">
-        <span class="ic">💪</span>
-        <div><h3>بوباي جيم</h3><span class="kind">موقع متجر ومكملات</span></div>
-      </div>
-      <p>موقع متجر مكملات غذائية: أقسام المنتجات، فروع الجيم ومواعيدها، وتنبيهات وطلب مباشر على واتساب.</p>
-      <div class="tags"><span>HTML / CSS / JS</span><span>متجر</span><span>واتساب</span></div>
-      <a class="btn" href="https://popeyegym0.github.io/1/" target="_blank" rel="noopener">شوف الموقع ↗</a>
-    </article>
-
-    <article class="card">
-      <div class="top">
-        <span class="ic">📚</span>
-        <div><h3>منصة مذاكرة</h3><span class="kind">منصة تعليمية</span></div>
-      </div>
-      <p>منصة دراسية بالمواد والمحاضرات: فيديو لكل محاضرة، ملخصات، امتحان لازم تعديه عشان تفتح اللي بعده، ومتابعة تقدم.</p>
-      <div class="tags"><span>HTML / CSS / JS</span><span>فيديو</span><span>امتحانات</span></div>
-      <a class="btn" href="https://att645355.github.io/study/" target="_blank" rel="noopener">شوف الموقع ↗</a>
-    </article>
-
-    <article class="card">
-      <div class="top">
-        <span class="ic">🎓</span>
-        <div><h3>منصة مي العربي</h3><span class="kind">منصة كورسات إنجليزي</span></div>
-      </div>
-      <p>منصة تعليم إنجليزي: كورسات بفيديو، واجبات وامتحانات بتتصحح لوحدها، دخول بحساب جوجل، وصفحة للطالب وصفحة للمدرسة.</p>
-      <div class="tags"><span>HTML / CSS / JS</span><span>Google Login</span><span>Firebase</span></div>
-      <a class="btn" href="https://att645355.github.io/may-elaraby/" target="_blank" rel="noopener">شوف الموقع ↗</a>
-    </article>
-
-    <article class="card">
-      <div class="top">
-        <span class="ic">🔐</span>
-        <div><h3>الخزنة</h3><span class="kind">خزنة فيديوهات خاصة</span></div>
-      </div>
-      <p>خزنة أونلاين لفيديوهات وصور خاصة: دخول بحساب، ورفع وتنظيم، والملفات محفوظة في مكان واحد بشكل خاص.</p>
-      <div class="tags"><span>HTML / CSS / JS</span><span>Supabase</span><span>تخزين خاص</span></div>
-      <span class="badge">قيد التشغيل، قريبًا</span>
-    </article>
-
-  </div>
-
-  <section class="contact">
-    <h2>عايز حاجة زي دي؟</h2>
-    <p>ابعتلي إيميل وفيه فكرة موقعك، وهرد عليك في أقرب وقت.</p>
-    <div class="mailrow">
-      <a class="mail" href="mailto:att645355@gmail.com">att645355@gmail.com</a>
-      <button class="copy" id="copyBtn" type="button">انسخ الإيميل</button>
     </div>
   </section>
 
-  <footer>أحمد شوقي مهلب · مواقع ويب كاملة من الصفر</footer>
+  <section class="contact">
+    <h2>Let's build yours</h2>
+    <p>Tell me about your project on WhatsApp and I'll reply the same day.</p>
+    <a class="wa" href="https://wa.me/201011181495" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.5-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.4.5-.6.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.2-.2-.4-.3zM12 21.5c-1.7 0-3.3-.4-4.7-1.3l-.3-.2-3.5.9.9-3.4-.2-.3A9.4 9.4 0 0 1 2.6 12 9.4 9.4 0 0 1 12 2.6 9.4 9.4 0 0 1 21.4 12 9.4 9.4 0 0 1 12 21.5zM12 .6C5.7.6.6 5.7.6 12c0 2 .5 4 1.5 5.7L0 24l6.5-1.7c1.6.9 3.5 1.4 5.5 1.4 6.3 0 11.4-5.1 11.4-11.4S18.3.6 12 .6z"/></svg>
+      WhatsApp 0101 118 1495
+    </a>
+  </section>
+
+  <footer>Ahmed Shawky · Full websites from scratch</footer>
 
 </div>
 <script>
-  var btn = document.getElementById('copyBtn');
-  btn.addEventListener('click', function () {
-    var mail = 'att645355@gmail.com';
-    var done = function () { btn.textContent = 'اتنسخ ✓'; setTimeout(function () { btn.textContent = 'انسخ الإيميل'; }, 1800); };
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(mail).then(done, fallback);
-    } else { fallback(); }
-    function fallback() {
-      var t = document.createElement('textarea');
-      t.value = mail; document.body.appendChild(t); t.select();
-      try { document.execCommand('copy'); done(); } catch (e) { btn.textContent = mail; }
-      document.body.removeChild(t);
-    }
-  });
+  (function () {
+    var birthYear = 2008, birthMonth = 0, birthDay = 1;
+    var now = new Date();
+    var age = now.getFullYear() - birthYear;
+    var hadBirthday = (now.getMonth() > birthMonth) || (now.getMonth() === birthMonth && now.getDate() >= birthDay);
+    if (!hadBirthday) age--;
+    var el = document.getElementById('age');
+    if (el) el.textContent = age;
+  })();
 </script>
 </body>
 </html>
